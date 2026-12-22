@@ -66,6 +66,8 @@ Free sample: MIT. Full set: commercial licence via Gumroad ($30) —
 use it in your own CI and client work; do not redistribute the
 documents themselves.
 
+**[Get the full RAG PDF Goldenset on Gumroad ($30)](https://fwanyo.gumroad.com/l/fbjtgh)**
+
 ---
 
 # 한국어 안내
